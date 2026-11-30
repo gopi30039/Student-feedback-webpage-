@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Feedback System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">SF</div>
+      <div>
+        <h1>Student Feedback System</h1>
+        <p>College Feedback Portal</p>
+      </div>
+    </div>
+    <span class="badge">STUDENT PORTAL</span>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">YOUR VOICE MATTERS</p>
+        <h2>Help us make learning better.</h2>
+        <p>Share your experience and suggestions. Your feedback helps improve teaching and campus facilities.</p>
+      </div>
+      <div class="welcome-icon" aria-hidden="true">✦</div>
+    </section>
+
+    <section class="form-card">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">FEEDBACK FORM</p>
+          <h2>Student Details</h2>
+        </div>
+        <span class="required-note">* Required fields</span>
+      </div>
+
+      <form id="feedbackForm">
+        <div class="form-grid">
+          <label>Student Name <span>*</span>
+            <input type="text" id="studentName" placeholder="Enter your full name" required>
+          </label>
+          <label>Register Number <span>*</span>
+            <input type="text" id="regNo" placeholder="Enter register number" required>
+          </label>
+          <label>Department <span>*</span>
+            <select id="department" required>
+              <option value="">Select department</option>
+              <option>CSE (AI &amp; ML)</option>
+              <option>Computer Science and Engineering</option>
+              <option>Information Technology</option>
+              <option>Electronics and Communication</option>
+              <option>Electrical and Electronics</option>
+              <option>Mechanical Engineering</option>
+              <option>Civil Engineering</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>Year of Study <span>*</span>
+            <select id="year" required>
+              <option value="">Select year</option>
+              <option>First Year</option>
+              <option>Second Year</option>
+              <option>Third Year</option>
+              <option>Fourth Year</option>
+            </select>
+          </label>
+          <label>Subject / Course <span>*</span>
+            <input type="text" id="subject" placeholder="Enter subject name" required>
+          </label>
+          <label>Faculty Name
+            <input type="text" id="faculty" placeholder="Enter faculty name">
+          </label>
+        </div>
+
+        <div class="divider"></div>
+        <div class="section-heading rating-heading">
+          <div>
+            <p class="eyebrow">RATE YOUR EXPERIENCE</p>
+            <h2>Feedback &amp; Ratings</h2>
+          </div>
+          <p class="hint">1 = Poor · 5 = Excellent</p>
+        </div>
+
+        <div class="rating-list">
+          <div class="rating-row">
+            <div><strong>Teaching Quality</strong><small>Clarity and explanation of topics</small></div>
+            <div class="stars" data-rating="teaching" aria-label="Teaching quality rating">
+              <button type="button" aria-label="Rate 1">★</button><button type="button" aria-label="Rate 2">★</button><button type="button" aria-label="Rate 3">★</button><button type="button" aria-label="Rate 4">★</button><button type="button" aria-label="Rate 5">★</button>
+            </div>
+          </div>
+          <div class="rating-row">
+            <div><strong>Course Content</strong><small>Usefulness of the syllabus and materials</small></div>
+            <div class="stars" data-rating="course" aria-label="Course content rating">
+              <button type="button" aria-label="Rate 1">★</button><button type="button" aria-label="Rate 2">★</button><button type="button" aria-label="Rate 3">★</button><button type="button" aria-label="Rate 4">★</button><button type="button" aria-label="Rate 5">★</button>
+            </div>
+          </div>
+          <div class="rating-row">
+            <div><strong>Classroom &amp; Facilities</strong><small>Classroom, laboratory and learning resources</small></div>
+            <div class="stars" data-rating="facilities" aria-label="Facilities rating">
+              <button type="button" aria-label="Rate 1">★</button><button type="button" aria-label="Rate 2">★</button><button type="button" aria-label="Rate 3">★</button><button type="button" aria-label="Rate 4">★</button><button type="button" aria-label="Rate 5">★</button>
+            </div>
+          </div>
+          <div class="rating-row">
+            <div><strong>Overall Experience</strong><small>Your overall learning experience</small></div>
+            <div class="stars" data-rating="overall" aria-label="Overall experience rating">
+              <button type="button" aria-label="Rate 1">★</button><button type="button" aria-label="Rate 2">★</button><button type="button" aria-label="Rate 3">★</button><button type="button" aria-label="Rate 4">★</button><button type="button" aria-label="Rate 5">★</button>
+            </div>
+          </div>
+        </div>
+
+        <label class="comments-label">Suggestions / Comments
+          <textarea id="comments" rows="5" placeholder="Write your feedback or suggestions here..."></textarea>
+        </label>
+
+        <label class="check-label">
+          <input type="checkbox" id="confirm" required>
+          <span>I confirm that the information provided is correct. <b>*</b></span>
+        </label>
+
+        <button class="submit-btn" type="submit">Submit Feedback <span>→</span></button>
+        <p class="privacy">Thank you for helping us improve the learning experience.</p>
+      </form>
+      <div id="successMessage" class="success-message" role="status" aria-live="polite" hidden>
+        <div class="success-icon">✓</div>
+        <h3>Thank you for your feedback!</h3>
+        <p>Your feedback has been recorded in this browser demo.</p>
+        <button type="button" id="newFeedback" class="reset-btn">Submit another response</button>
+      </div>
+    </section>
+    <footer>© 2026 Student Feedback System · College Portal</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
